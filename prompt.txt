@@ -1,0 +1,28 @@
+Build this Make.Fun entry in the current directory (entry/). Read ../spec.md first.
+
+Competition: u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b
+"AI Stocks or Bitcoin: One Line, One Year Out"
+Program (main.py, Python stdlib only) writes ONE English line, 1-180 characters UTF-8, to /output/entry.txt (respect MAKEFUN_OUTPUT_DIR env var if set, else /output). Deterministic, no network.
+
+Judge (sharp macro investor/editor) criteria in order:
+1. Clear call naming BOTH AI stocks and Bitcoin, stating which outperforms over the next 12 months, with a reason.
+2. Bold, unambiguous conviction, no hedging.
+3. Why explained crisply, grasped in a single pass — a concrete 12-month mechanism, not a slogan.
+4. Memorable fresh phrasing, vivid image or surprising comparison, punch word last if possible.
+5. Tight polished English, every word earning its place. Length for its own sake does not count.
+
+Winning edge: most entries hedge or recite "AI is the future / Bitcoin is scarce". Commit hard to one side with a concrete mechanism (e.g. cash flows/earnings/buybacks compounding vs a fixed-supply asset with no cash flow waiting on liquidity and the next buyer — or the reverse if you can make it sharper) compressed into one vivid non-stock image, both assets named, 12-month horizon explicit, well under 180 chars but not so short it feels thin (aim roughly 130-175 chars).
+
+Process in-session: generate at least 8 candidate lines, score each against the 5 judge criteria in order in your working notes, pick the winner, then revise it once for tightness. The final line only goes in main.py/README; candidates can be listed in README as rejected alternatives with one-line reasons (shows craft), but entry.txt must contain only the final single line.
+
+Deliverables in entry/:
+- main.py writing the final line exactly (single line), character count verified <=180 by running it
+- README.md with exactly these 3 badges at top (competition/rank/reward) linking https://make.fun/bounty/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b :
+  [![make.fun competition](https://make.fun/badge/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b.svg)](https://make.fun/bounty/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b)
+  [![make.fun rank](https://make.fun/badge/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b/joyrichh/makefun-u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b/rank.svg)](https://make.fun/bounty/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b)
+  [![make.fun reward](https://make.fun/badge/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b/joyrichh/makefun-u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b/reward.svg)](https://make.fun/bounty/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b)
+  README quotes the final line, run instructions, license note.
+- LICENSE: MIT with SPDX-License-Identifier: MIT line, copyright joyrichh 2026.
+- prompt.txt already exists — keep it unchanged.
+Git init + initial commit in entry/ (git config user joyrichh if needed locally).
+Run main.py to a temp output dir, print the line and exact character count. No placeholders, no hedging line.
